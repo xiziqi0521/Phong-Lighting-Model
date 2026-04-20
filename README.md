@@ -108,15 +108,16 @@ python phong_advanced.py
 | Kd（漫反射系数） | 0.0 ~ 1.0 | 0.7 | 控制受光面亮度 |
 | Ks（镜面高光系数）| 0.0 ~ 1.0 | 0.5 | 控制高光强度 |
 | Shininess（高光指数）| 1.0 ~ 128.0 | 32.0 | 控制高光集中程度 |
-<img width="400" height="330" alt="20260420_083936" src="https://github.com/user-attachments/assets/f469f5e5-5d7d-4691-b1a0-334e018adaac" />
 
+<img width="400" height="330" alt="20260420_083757" src="https://github.com/user-attachments/assets/1fe4dbb2-2a66-4020-8f06-1beba7636da1" />
 ### 升级版新增（复选框）
 
 | 开关 | 默认 | 说明 |
 |------|------|------|
 | Blinn-Phong | 关 | 勾选后用半程向量 H 替代反射向量 R |
 | Hard Shadow | 关 | 勾选后启用 Shadow Ray 硬阴影 |
-<img width="400" height="330" alt="20260420_083757" src="https://github.com/user-attachments/assets/aaed3995-21aa-4cb7-b23a-fc570721ae92" />
+
+<img width="400" height="330" alt="20260420_083936" src="https://github.com/user-attachments/assets/2a77871b-8914-409b-9963-adf7019927c0" />
 
 ---
 
